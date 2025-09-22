@@ -1,0 +1,6 @@
+@WebAppTenkoff_HostAddress = http://localhost:5159
+
+GET {{WebAppTenkoff_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
